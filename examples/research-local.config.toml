@@ -1,0 +1,6 @@
+# Opt in from a local named profile after installing the intended stdio server.
+# Replace the command and arguments with the launcher for a pinned, reviewed local installation.
+[mcp_servers.research_local]
+enabled = false
+command = "node"
+args = ["./path-to-installed-server/server.mjs"]
